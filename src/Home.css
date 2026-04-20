@@ -1,0 +1,22 @@
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+}
+
+.home-text h1 {
+  font-size: 2.5rem;
+}
+
+.home-image img {
+  width: 250px;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+}
